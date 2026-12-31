@@ -60,6 +60,7 @@
     document.documentElement.lang = lang;
     document.querySelectorAll("[data-i18n]").forEach(function (el) { el.textContent = t(el.dataset.i18n); });
     document.getElementById("lang").textContent = t("lang_switch");
+    ["title", "ariaLabel"].forEach(function (k) { document.getElementById("coffee")[k] = t("coffee_go"); });
     if (data) {
       renderCards();
       renderCredits();

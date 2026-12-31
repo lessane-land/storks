@@ -12,7 +12,7 @@
 <link rel="icon" href="icon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
-<link rel="stylesheet" href="css/site.css?v=202611070800">
+<link rel="stylesheet" href="css/site.css?v=202612310900">
 <!-- Cloudflare Web Analytics: privacy-first, no cookies -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b7c873d366aa41128102b5e345dff3e0"}'></script>
 </head>
@@ -28,6 +28,7 @@
   <button class="pill" id="lang" type="button" aria-label="Language">EN</button>
   <button class="pill" id="flock" type="button" data-i18n="flock" hidden>Volver a la bandada</button>
   <button class="pill" id="credits-open" type="button" data-i18n="credits">Créditos</button>
+  <a class="pill coffee-pill" id="coffee" href="https://ko-fi.com/lessane" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.500 10.500h12v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4zM16.500 11.500H18a2.500 2.500 0 0 1 0 5h-1.500M8.500 7.500v-3M12.500 7.500v-3"/></svg></a>
 </nav>
 
 <section class="birds" id="birds" aria-live="polite"></section>
@@ -49,6 +50,11 @@
   <div class="sheet-body">
     <button class="pill sheet-close" id="credits-close" type="button" data-i18n="close">Cerrar</button>
     <h2 data-i18n="credits">Créditos</h2>
+    <div class="coffee">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><g class="steam"><path d="M26 17c-4-4 4-6 0-10"/><path d="M35 17c-4-4 4-6 0-10"/></g><path d="M17 23h27v13a8 8 0 0 1-8 8H25a8 8 0 0 1-8-8zM44 26h3a5.500 5.500 0 0 1 0 11h-3.300"/><path d="M5 44c14 7 40 7 54 0M7 49c14 7 36 7 50 0M12 54c12 5 28 5 40 0M9 40l13 16M22 43 14 57M34 46l12 11M52 41 40 57M57 42 46 53M29 46l-4 11"/></svg>
+      <div><p class="coffee-line" data-i18n="coffee"></p><p class="coffee-how" data-i18n="coffee_how"></p></div>
+      <a class="pill coffee-go" href="https://ko-fi.com/lessane" target="_blank" rel="noopener" data-i18n="coffee_go"></a>
+    </div>
     <p data-i18n="credits_intro"></p>
     <ul id="credits-studies"></ul>
     <p data-i18n="credits_data"></p>
@@ -80,8 +86,8 @@
 </svg>
 
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="js/i18n.js?v=202611061933"></script>
-<script src="js/flow.js?v=202611061933"></script>
-<script src="js/app.js?v=202611061933"></script>
+<script src="js/i18n.js?v=202612310900"></script>
+<script src="js/flow.js?v=202612310900"></script>
+<script src="js/app.js?v=202612310900"></script>
 </body>
 </html>
